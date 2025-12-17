@@ -1,0 +1,83 @@
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: white; 
+  color: black;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.main-content .body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+.logo-block {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo-block img.logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav ul li {
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.nav ul li:hover {
+  color: #f1c40f;
+}
+
+.user-settings {
+  position: relative;
+}
+
+.user-menu {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background-color: #1d5fa0;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  min-width: 150px;
+  z-index: 1001;
+  overflow: hidden;
+}
+
+.user-menu button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  color: #ecf0f1;
+}
+
+.user-menu button:hover {
+  background-color: #2c3e50;
+  color: #f1c40f;
+}

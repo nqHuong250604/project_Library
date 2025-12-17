@@ -1,0 +1,96 @@
+/* === Borrow.css === */
+
+.borrow-container {
+  max-width: 1000px;
+  margin: 100px auto 40px; /* chừa khoảng trống dưới header */
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Nút chung */
+.borrow-container button {
+  padding: 8px 14px;
+  margin: 5px;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff; /* xanh dương */
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.borrow-container button:hover {
+  background-color: #0056b3;
+}
+
+/* Danh sách sách đã mượn */
+.borrow-list {
+  margin-top: 20px;
+}
+
+.borrow-item {
+  padding: 12px 16px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Trạng thái sách */
+.borrow-status {
+  font-weight: 500;
+  color: #555;
+}
+
+/* Search form */
+.borrow-search {
+  margin-top: 25px;
+  display: flex;
+  gap: 10px;
+}
+
+.borrow-search input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.borrow-search button {
+  background-color: #28a745; /* xanh lá */
+}
+
+.borrow-search button:hover {
+  background-color: #1e7e34;
+}
+
+@media (max-width: 768px) {
+  .borrow-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .borrow-search {
+    flex-direction: column;
+  }
+}
+
+.borrow-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+  text-align: center;
+}
+
+.btn-warning {
+  border-radius: 5px;
+}

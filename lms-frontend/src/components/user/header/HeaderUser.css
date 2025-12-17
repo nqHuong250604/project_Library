@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+.header .main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* căn giữa toàn bộ nội dung */
+  gap: 50px; /* khoảng cách giữa logo, nav, button */
+}
+
+.header .body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.header .logo-block {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header .logo-block .logo {
+  width: 50px;
+  height: auto;
+}
+
+.header .logo-block .logo-text {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+.header .nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.header .nav a {
+  text-decoration: none !important;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.header .nav a:hover {
+  color: #007bff;
+}
+
+.header .action .btn-sign-up {
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.header .action .btn-sign-up:hover {
+  background: #0056b3;
+}
+
+/* Căn giữa logo + nav + button trong body */
+.header .body {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  gap: 50px; /* khoảng cách giữa các phần */
+}
+
+/* Nếu muốn nav nằm giữa, logo trái, button phải */
+.header .main-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
